@@ -1,0 +1,9 @@
+{
+  "name": "wrisai-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот WrisAI",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
